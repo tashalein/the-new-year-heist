@@ -1,3 +1,21 @@
+# THE NEW YEAR HEIST — Последний мандарин
+
+[**Играть на телефоне через GitHub Pages**](https://tashalein.github.io/the-new-year-heist/)
+
+Семейный детектив на четырёх игроков. В версии GitHub Pages используется один телефон: передавайте его по очереди, чтобы сохранить тайну ролей. Прогресс хранится на устройстве, игра может работать офлайн после первой полной загрузки.
+
+[Играть на четырёх устройствах через код комнаты](https://mandarin-case-001-ny.folksyapron32.chatgpt.site) — серверная версия, нужен доступ к хостингу Sites.
+
+## Разработка
+
+GitHub Pages запускает `index.html` из корня ветки main. Исходники браузерной версии — `pages-play/`. После изменений:
+
+```bash
+node_modules/.bin/esbuild pages-play/entry.tsx --bundle --minify --jsx=automatic --define:process.env.NODE_ENV='"production"' --platform=browser --target=es2020 --outfile=game-pages.js
+```
+
+---
+
 # vinext-starter
 
 A clean full-stack starter running on [vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and Drizzle support.
